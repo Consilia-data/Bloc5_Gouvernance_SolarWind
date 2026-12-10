@@ -1,4 +1,4 @@
-# Bloc 5 — Gouvernance des données avec Unity Catalog
+# Bloc 5:  Gouvernance des données avec Unity Catalog
 
 Ce TP Databricks de LYRA Academy répond à une question concrète : **comment permettre à deux utilisateurs de consulter la production électrique d’un site tout en réservant l’adresse e-mail du contact à l’équipe d’exploitation ?**
 
